@@ -10,6 +10,7 @@ export default function Header() {
     { name: 'Skills', href: '#skills' },
     { name: 'Projects', href: '#projects' },
     { name: 'Education', href: '#education' },
+    { name: 'Downloads', href: '#downloads' },
     { name: 'Contact', href: '#contact' },
   ];
 
